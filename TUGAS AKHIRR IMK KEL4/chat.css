@@ -1,0 +1,135 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* HEADER */
+header {
+    padding: 10px;
+    background: #020617;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+header img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#roomInfo {
+    font-weight: bold;
+    flex: 1;
+}
+
+.clearBtn {
+    background: #dc2626;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* CHAT MESSAGES */
+#messages {
+    height: calc(100vh - 120px);
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.msg {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+    align-items: flex-end;
+    animation: fade 0.2s;
+}
+
+.me {
+    flex-direction: row-reverse;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.bubble {
+    background: #1e293b;
+    padding: 8px 10px;
+    border-radius: 14px;
+    max-width: 70%;
+}
+
+.me .bubble {
+    background: #2563eb;
+}
+
+.admin .bubble {
+    background: #16a34a;
+}
+
+.user {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.time {
+    font-size: 10px;
+    color: #94a3b8;
+    text-align: right;
+}
+
+/* DELETE ICON */
+.delete {
+    float: right;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* SEND BOX */
+#sendBox {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #020617;
+    border-top: 1px solid #334155;
+}
+
+#sendBox input {
+    flex: 1;
+    border: none;
+    border-radius: 18px;
+    padding: 8px;
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+#sendBox button {
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+/* ANIMATIONS */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Chat</title>
+    
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <img id="profileImg" src="https://i.imgur.com/6VBx3io.png" title="Klik untuk ganti foto">
+        <div id="roomInfo"></div>
+        
+        <!-- Input foto tersembunyi -->
+        <input type="file" id="changePhoto" accept="image/*" style="display:none">
+        
+        <!-- Tombol hapus semua (admin) -->
+        <button id="clearAll" class="clearBtn" style="display:none">🗑️ semua</button>
+    </header>
+    
+    <!-- Pesan -->
+    <div id="messages"></div>
+    
+    <!-- Input pesan -->
+    <div id="sendBox">
+        <input id="msgInput" placeholder="Tulis pesan...">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="chat.js"></script>
+</body>
+</html>
